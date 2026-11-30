@@ -136,7 +136,7 @@ The following learning paths organise the 52 lessons into four areas: lower seco
 
 This classification is a guide; the respective curricula and examination requirements are authoritative.
 
-- [Standing Conference of the Ministers of Education and Cultural Affairs – General education](https://www.kmk.org/downloads-dokumente/beschluesse-und-veroeffentlichungen/bildung-/-schule/allgemeine-bildung.html) · Lower and upper secondary education and Abitur; general orientation on education requirements · Access date unknown · Content verified: 2026-11-26
+- [Standing Conference of the Ministers of Education and Cultural Affairs – General education](https://www.kmk.org/downloads-dokumente/beschluesse-und-veroeffentlichungen/bildung-/-schule/allgemeine-bildung.html) · Lower and upper secondary education and Abitur; general orientation on education requirements · Last accessed: 2026-11-22 · Content verified: 2026-11-26
 
 ## Self-assessment and alternative starting points {#S4}
 
